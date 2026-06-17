@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículo | Michelle Kurtz</title>
+    <link href="css/style.css" rel="stylesheet">
+    <script>if (localStorage.getItem("tema") === "escuro") document.documentElement.classList.add("dark");</script>
+</head>
+
+<body>
+    <!-- Hero -->
+    <header class="page-hero">
+        <div class="container">
+            <span class="label">Trajetória</span>
+            <h1>Meu <em>Currículo</em></h1>
+            <p>
+                Minha trajetória acadêmica, habilidades e projetos em desenvolvimento.
+            </p>
+        </div>
+    </header>
+
+    <!-- Nav -->
+    <nav class="nav-second">
+        <ul class="container">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Sobre Mim</a></li>
+            <li><a href="#" aria-current="page">Currículo</a></li>
+            <li><a href="contact.html">Contato</a></li>
+            <li><a href="receitas.html">Receitas</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- Objetivo -->
+        <section class="section curriculum-section">
+            <div class="container">
+                <span class="label">Foco</span>
+                <h2>Objetivo Profissional</h2>
+                <p>
+                    Busco oportunidades para desenvolver minhas habilidades na área da tecnologia,
+                    adquirir experiência prática e crescer profissionalmente.
+                </p>
+            </div>
+        </section>
+
+        <!-- Formação -->
+        <section class="section curriculum-section" id="academic">
+            <div class="container">
+                <span class="label">Educação</span>
+                <h2>Formação Acadêmica</h2>
+                <div class="table-wrapper">
+                    <table>
+                        <tr>
+                            <th>Curso</th>
+                            <th>Instituição</th>
+                            <th>Início - Término</th>
+                        </tr>
+                        <tr>
+                            <td>Ciência da Computação</td>
+                            <td>UPF</td>
+                            <td>2026 – Prev. 2029</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section class="section curriculum-section">
+            <div class="container">
+                <span class="label">Stack</span>
+                <h2>Habilidades Técnicas</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">HTML</div>
+                    <div class="skill-card">CSS</div>
+                    <div class="skill-card">JavaScript</div>
+                    <div class="skill-card">Python</div>
+                    <div class="skill-card">Flask</div>
+                    <div class="skill-card">Java</div>
+                    <div class="skill-card">Git/GitHub</div>
+                    <div class="skill-card">MySQL</div>
+                    <div class="skill-card">MongoDB</div>
+                    <div class="skill-card">REST APIs</div>
+                    <div class="skill-card">Programação Orientada a Objetos</div>
+                    <div class="skill-card">Lógica de Programação</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Soft Skills -->
+        <section class="section curriculum-section">
+            <div class="container">
+                <span class="label">Perfil</span>
+                <h2>Soft Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">Comunicação Eficaz</div>
+                    <div class="skill-card">Trabalho em Equipe</div>
+                    <div class="skill-card">Aprendizado Contínuo</div>
+                    <div class="skill-card">Organização</div>
+                    <div class="skill-card">Resolução de Problemas</div>
+                    <div class="skill-card">Adaptabilidade</div>
+                    <div class="skill-card">Proatividade</div>
+                    <div class="skill-card">Responsabilidade</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cursos -->
+        <section class="section curriculum-section">
+            <div class="container">
+                <span class="label">Formação complementar</span>
+                <h2>Cursos Complementares</h2>
+                <ul>
+                    <li>Estudos em Python para desenvolvimento de aplicações e automação</li>
+                    <li>Aprendizado de Java e conceitos de programação orientada a objetos</li>
+                    <li>Desenvolvimento web com HTML5, CSS3 e JavaScript</li>
+                    <li>Aprimoramento contínuo por meio de cursos online e projetos práticos</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+        <section class="section curriculum-section" id="github">
+            <div class="container">
+                <span class="label">Portfólio</span>
+                <h2>Projetos Acadêmicos</h2>
+
+                <div class="cards-grid-small">
+
+                    <article class="mini-card">
+                        <a href="https://github.com/michellekurtzz" target="_blank">
+                            <h3>GitHub</h3>
+                            <p>
+                                Para visualizar projetos, exercícios e outras atividades desenvolvidas durante
+                                meus estudos, acesse meu GitHub.
+                            </p>
+                        </a>
+                    </article>
+
+                    <article class="mini-card">
+                        <a href="https://michellekurtzz.github.io/" target="_blank">
+                            <h3>Blog Pessoal</h3>
+                            <p>
+                                Acesse a versão publicada deste blog pessoal e portfólio acadêmico, desenvolvida
+                                com HTML, CSS e JavaScript.
+                            </p>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Michelle Kurtz • Blog Pessoal</p>
+    </footer>
+
+    <div id="accessibility-controls">
+        <button id="darkModeButton" aria-label="Ativar modo escuro">🌙</button>
+        <button id="increaseFont" aria-label="Aumentar fonte">A+</button>
+        <button id="decreaseFont" aria-label="Diminuir fonte">A−</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

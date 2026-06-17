@@ -1,0 +1,174 @@
+/* GLOBAL: variáveis, reset, tipografia, utilitários */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap');
+
+:root {
+    /* Paleta */
+    --bg:           #F9F7F4;
+    --bg-alt:       #F2EFE9;
+    --surface:      #FFFFFF;
+    --border:       #DDD8CF;
+    --text:         #2C2825;
+    --text-muted:   #7A7168;
+    --heading:      #1A1715;
+    --accent:       #B89A6A;
+    --accent-hover: #9A7F54;
+    --accent-light: #F0E8D8;
+    --nav-bg:       rgba(249,247,244,0.94);
+
+    /* Tipografia */
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body:    'Inter', system-ui, sans-serif;
+
+    /* Escala */
+    --fs-xs:   0.75rem;
+    --fs-sm:   0.8125rem;
+    --fs-base: 1rem;
+    --fs-md:   1.125rem;
+    --fs-lg:   1.5rem;
+    --fs-xl:   2rem;
+    --fs-2xl:  3rem;
+    --fs-3xl:  4.5rem;
+
+    /* Espaçamento */
+    --sp-xs:  0.5rem;
+    --sp-sm:  1rem;
+    --sp-md:  2rem;
+    --sp-lg:  4rem;
+    --sp-xl:  7rem;
+
+    /* Transição suave */
+    --ease:   0.28s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --radius: 2px;
+}
+
+/* Remove margens e paddings padrão dos navegadores */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: var(--font-body);
+    font-weight: 300;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    transition: background-color var(--ease), color var(--ease);
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color var(--ease), opacity var(--ease);
+}
+
+nav ul { list-style: none; }
+
+main ul, main ol { margin-left: 1.5rem; }
+
+/* Tipografia */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1.1;
+    color: var(--heading);
+}
+
+/* clamp() faz o tamanho variar conforme a tela */
+h1 { font-size: clamp(2.5rem, 6vw, var(--fs-3xl)); }
+h2 { font-size: clamp(1.8rem, 4vw, var(--fs-2xl)); }
+h3 { font-size: clamp(1.3rem, 3vw, var(--fs-xl)); }
+h4 { font-size: var(--fs-lg); }
+
+p {
+    font-size: var(--fs-base);
+    max-width: 65ch;
+    color: var(--text);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section    { padding: var(--sp-xl) 0; }
+.section-sm { padding: var(--sp-lg) 0; }
+
+.label {
+    display: inline-block;
+    font-size: var(--fs-xs);
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+}
+
+.serif-italic {
+    font-family: var(--font-display);
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: var(--sp-md);
+    background: var(--heading);
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+footer p {
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+    letter-spacing: 0.04em;
+    max-width: none;
+}
+
+
+/* Botões de acessibilidade */
+#accessibility-controls {
+    position: fixed;
+    right: var(--sp-md);
+    bottom: var(--sp-md);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    z-index: 1000;
+}
+
+#accessibility-controls button {
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-family: var(--font-body);
+    font-weight: 500;
+    transition: background var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+#accessibility-controls button:hover {
+    background: var(--heading);
+    color: var(--bg);
+    border-color: var(--heading);
+    transform: scale(1.07);
+}

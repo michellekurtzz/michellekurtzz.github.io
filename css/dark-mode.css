@@ -1,0 +1,171 @@
+/* DARK MODE: classe html.dark */
+html.dark {
+
+    --bg:           #181614;
+    --bg-alt:       #1F1C19;
+    --surface:      #242018;
+    --border:       #38332C;
+    --text:         #C8C0B0;
+    --text-muted:   #8C8070;
+    --heading:      #EDE8DF;
+    --accent:       #C9A96E;
+    --accent-hover: #DFC08A;
+    --accent-light: #2A2318;
+    --nav-bg:       rgba(24,22,20,0.94);
+}
+
+/* Hero*/
+html.dark .page-hero {
+    background: #111009;
+}
+
+html.dark .page-hero::after {
+    background: var(--bg);
+}
+
+html.dark .page-hero h1,
+html.dark .page-hero p {
+    color: #EDE8DF;
+}
+
+html.dark .page-hero h1 em {
+    color: var(--accent);
+}
+
+/* Hero (index.html) */
+html.dark .hero {
+    background: var(--bg);
+}
+
+html.dark .hero::before {
+    background: radial-gradient(ellipse at center, rgba(201,169,110,0.07) 0%, transparent 65%);
+}
+
+/* Explore-section */
+html.dark .explore {
+    background: var(--bg-alt);
+    border-top-color: var(--border);
+}
+
+/* Card hover*/
+html.dark .card:hover {
+    background: var(--surface);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.4);
+}
+
+/* Botão de acessibilidade */
+html.dark #accessibility-controls button {
+    background: var(--surface);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+html.dark #accessibility-controls button:hover {
+    background: var(--accent);
+    color: var(--bg);
+    border-color: var(--accent);
+}
+
+/* Nav */
+html.dark .main-header,
+html.dark .nav-second,
+html.dark .nav-recipe {
+    background: var(--nav-bg);
+    border-bottom-color: var(--border);
+}
+
+/* Formulário */
+html.dark form input,
+html.dark form textarea {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+html.dark form input:focus,
+html.dark form textarea:focus {
+    border-color: var(--accent);
+    background: #2A2520;
+}
+
+/* Tabelas */
+html.dark th {
+    background: #111009;
+    color: var(--heading);
+}
+
+html.dark td {
+    border-bottom-color: var(--border);
+    color: var(--text-muted);
+}
+
+html.dark table {
+    background: var(--surface);
+}
+
+/* About sections */
+html.dark .about-section:nth-child(even) { background: var(--bg-alt); }
+html.dark .about-section:nth-child(odd)  { background: var(--bg); }
+
+/* Curriculum sections */
+html.dark .curriculum-section:nth-child(even) { background: var(--bg-alt); }
+html.dark .curriculum-section:nth-child(odd)  { background: var(--bg); }
+
+/* Recipe quote */
+html.dark .recipe-quote {
+    background: var(--surface);
+    border-left-color: var(--accent);
+}
+
+/* Music cards */
+html.dark #musics .music-card.mini-card:hover {
+    border-color: #9a7f5460;
+}
+
+/* Footer */
+html.dark footer {
+    background: #111009;
+    border-top-color: var(--border);
+}
+
+/* Skill cards */
+html.dark .skill-card {
+    background: var(--surface);
+    border-color: var(--border);
+    color: var(--text);
+}
+
+html.dark .skill-card:hover {
+    background: var(--accent);
+    color: var(--bg);
+    border-color: var(--accent);
+}
+
+/* Contact form section */
+html.dark .contact-form-section {
+    background: var(--surface);
+    border-color: var(--border);
+}
+
+html.dark form button {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+html.dark form button:hover {
+    background: var(--accent-hover);
+}
+
+/* Movie overlay já escuro, ok */
+
+/* Recipe info tags */
+html.dark .recipe-info span {
+    background: var(--surface);
+    border-color: var(--border);
+    color: var(--text-muted);
+}
+
+/* Explore section page-hero wave */
+html.dark .page-hero::before {
+    background: radial-gradient(ellipse 70% 80% at 80% 50%, rgba(201,169,110,0.06) 0%, transparent 70%);
+}

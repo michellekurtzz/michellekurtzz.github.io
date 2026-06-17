@@ -1,0 +1,136 @@
+/* Hero (index.html) */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: var(--bg);
+    position: relative;
+    overflow: hidden;
+}
+
+/* Detalhe decorativo de fundo */
+.hero::before {
+    content: '';
+    position: absolute;
+    right: -5%;
+    top: -20%;
+    width: 70%;
+    height: 140%;
+    background: radial-gradient(ellipse at center, var(--accent-light) 0%, transparent 65%);
+    pointer-events: none;
+}
+
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 5rem;
+    position: relative;
+}
+
+.hero-eyebrow {
+    font-size: var(--fs-xs);
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.25rem;
+}
+
+.hero-text h2 {
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 300;
+    line-height: 1.05;
+    margin-bottom: 1.5rem;
+    color: var(--heading);
+}
+
+.hero-text h2 em {
+    font-style: italic;
+    color: var(--accent);
+}
+
+.hero-quote {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    padding-left: 1rem;
+    border-left: 2px solid var(--accent);
+    line-height: 1.6;
+    max-width: 48ch;
+}
+
+.hero-body {
+    color: var(--text-muted);
+    font-size: var(--fs-base);
+    max-width: 44ch;
+}
+
+.hero-image {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 440px;
+    border-radius: 4px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    transition:
+        transform 1.2s cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 1.2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-image img:hover {
+    transform: translateY(-10px) scale(1.2);
+    box-shadow: 0 35px 90px rgba(0, 0, 0, 0.2);
+}
+
+.img-dark {
+    display: none;
+}
+
+.dark .img-light {
+    display: none;
+}
+
+.dark .img-dark {
+    display: block;
+}
+
+/* Page Hero (páginas internas) */
+.page-hero {
+    background: var(--heading);
+    color: #EDE8DF;
+    padding: var(--sp-xl) 0 calc(var(--sp-xl) + 40px);
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 48px;
+    background: var(--bg);
+    clip-path: ellipse(55% 100% at 50% 100%);
+}
+
+.page-hero h1 {
+    color: #EDE8DF;
+}
+
+.page-hero h1 em {
+    color: var(--accent);
+    font-style: italic;
+}
+
+.page-hero p {
+    color: rgba(237, 232, 223, 0.7);
+    margin-top: var(--sp-sm);
+    max-width: 52ch;
+}

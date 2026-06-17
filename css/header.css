@@ -1,0 +1,165 @@
+/* Header (index.html) */
+.main-header {
+    position: sticky;
+    top: 0;
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 1000;
+    transition: background var(--ease), border-color var(--ease);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.1rem 0;
+}
+
+.logo {
+    font-family: var(--font-display);
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: var(--heading);
+    letter-spacing: -0.01em;
+}
+
+.menu ul {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.menu a {
+    font-size: var(--fs-sm);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--text-muted);
+    position: relative;
+    transition: color var(--ease);
+}
+
+.menu a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--accent);
+    transition: width var(--ease);
+}
+
+.menu a:hover {
+    color: var(--heading);
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+/* Nav secundário (páginas internas) */
+.nav-second {
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 0.9rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background var(--ease), border-color var(--ease);
+}
+
+.nav-second ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-second a {
+    font-size: var(--fs-sm);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--text-muted);
+    position: relative;
+    transition: color var(--ease);
+}
+
+.nav-second a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--accent);
+    transition: width var(--ease);
+}
+
+.nav-second a:hover,
+.nav-second a[aria-current="page"] {
+    color: var(--heading);
+}
+
+.nav-second a:hover::after,
+.nav-second a[aria-current="page"]::after {
+    width: 100%;
+}
+
+
+/* Nav receitas individuais */
+.nav-recipe {
+    background: var(--nav-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: background var(--ease), border-color var(--ease);
+}
+
+.nav-recipe .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5rem;
+    padding: 0.9rem 0;
+    flex-wrap: wrap;
+}
+
+.nav-recipe a {
+    font-size: var(--fs-sm);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--text-muted);
+    position: relative;
+    transition: color var(--ease);
+}
+
+.nav-recipe a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 1px;
+    background: var(--accent);
+    transition: width var(--ease);
+}
+
+.nav-recipe a:hover { color: var(--heading); }
+.nav-recipe a:hover::after { width: 100%; }
+
+.nav-recipe .back-link {
+    margin-right: auto;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.nav-recipe .back-link:hover { color: var(--accent-hover); }

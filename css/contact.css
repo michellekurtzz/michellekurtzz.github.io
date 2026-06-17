@@ -1,0 +1,79 @@
+/* Contato */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 5rem;
+    align-items: start;
+}
+
+.contact-info { padding-top: 0.5rem; }
+.contact-info h2   { margin: 0.75rem 0 1.25rem; }
+.contact-info p    { color: var(--text-muted); margin-bottom: 1rem; }
+
+/* formulário */
+.contact-form-section {
+    background: var(--surface);
+    padding: 2.5rem;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+form label {
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: var(--text);
+    margin-top: 0.75rem;
+    text-transform: uppercase;
+}
+
+form label:first-child { margin-top: 0; }
+
+form input,
+form textarea {
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: var(--fs-base);
+    font-weight: 300;
+    transition: border-color var(--ease), background var(--ease);
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: var(--surface);
+}
+
+form textarea { resize: vertical; min-height: 130px; }
+
+form button {
+    margin-top: 1rem;
+    background: var(--heading);
+    color: var(--bg);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 2px;
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: var(--fs-sm);
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: background var(--ease), transform var(--ease);
+}
+
+form button:hover {
+    background: var(--accent);
+    transform: translateY(-1px);
+}

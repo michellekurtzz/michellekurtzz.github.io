@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Michelle Kurtz</title>
+    <link href="css/style.css" rel="stylesheet">
+    <script>if (localStorage.getItem("tema") === "escuro") document.documentElement.classList.add("dark");</script>
+</head>
+
+<body>
+    <!-- Hero -->
+    <header class="page-hero">
+        <div class="container">
+            <span class="label">Fale comigo</span>
+            <h1>Entre em <em>Contato</em></h1>
+            <p>
+                Vamos conversar sobre tecnologia, projetos, oportunidades ou trocar experiências.
+            </p>
+        </div>
+    </header>
+
+    <!-- Nav -->
+    <nav class="nav-second">
+        <ul class="container">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Sobre Mim</a></li>
+            <li><a href="curriculum.html">Currículo</a></li>
+            <li><a href="#" aria-current="page">Contato</a></li>
+            <li><a href="receitas.html">Receitas</a></li>
+        </ul>
+    </nav>
+
+    <main class="section">
+        <div class="container contact-grid">
+
+            <!-- Texto -->
+            <section class="contact-info">
+                <span class="label">Contato</span>
+                <h2>Vamos conversar!</h2>
+                <p>
+                    Se quiser entrar em contato para conversar sobre tecnologia,
+                    projetos acadêmicos, oportunidades profissionais ou apenas
+                    trocar experiências, envie uma mensagem.
+                </p>
+                <p>
+                    Estou sempre aberta para aprender coisas novas e conhecer
+                    pessoas da área.
+                </p>
+            </section>
+
+
+            <!-- Formulario -->
+            <section class="contact-form-section">
+                <form id="contactForm">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" minlength="3" placeholder="Seu nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+                    <label for="assunto">Assunto</label>
+                    <input type="text" id="assunto" name="assunto" minlength="3" placeholder="Sobre o que é?" required>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" minlength="10" placeholder="Sua mensagem..." required></textarea>
+
+                    <button type="submit">Enviar mensagem</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Michelle Kurtz • Blog Pessoal</p>
+    </footer>
+
+    <div id="accessibility-controls">
+        <button id="darkModeButton" aria-label="Ativar modo escuro">🌙</button>
+        <button id="increaseFont" aria-label="Aumentar fonte">A+</button>
+        <button id="decreaseFont" aria-label="Diminuir fonte">A−</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

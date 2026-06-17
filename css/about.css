@@ -1,0 +1,120 @@
+/* About */
+.about-profile { background: var(--bg); }
+
+.profile-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 5rem;
+    align-items: center;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 16px 48px rgba(0,0,0,0.1);
+}
+
+.profile-text h2 { margin-bottom: 1.25rem; }
+.profile-text p   { margin-bottom: 1rem; color: var(--text-muted); }
+
+
+/* Sections alternadas */
+.about-section {
+    padding: var(--sp-xl) 0;
+    border-top: 1px solid var(--border);
+}
+
+.about-section:nth-child(even) {
+    background: var(--bg-alt);
+}
+
+.about-section h2 { margin-bottom: 1.5rem; }
+
+.about-section ul  { margin-top: 1rem; }
+.about-section li  { margin-bottom: 0.75rem; color: var(--text-muted); }
+
+
+/* Music cards */
+.cards-grid-small {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.music-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform var(--ease), box-shadow var(--ease);
+}
+
+.music-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+.music-card iframe {
+    width: 100% !important;
+    display: block;
+}
+
+.music-card p {
+    padding: 1rem;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-muted);
+}
+
+/* Grid filmes */
+.movies-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.movie-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.movie-card img {
+    width: 100%;
+    height: 395px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.movie-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(10,8,6,0.96) 0%, rgba(10, 8, 6, 0.651) 65%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    opacity: 0;
+    transition: opacity 0.4s var(--ease);
+}
+
+.movie-overlay h3 {
+    color: #fff;
+    font-size: var(--fs-base);
+    margin-bottom: 0.5rem;
+}
+
+.movie-overlay p {
+    color: rgba(255,255,255,0.78);
+    font-size: var(--fs-sm);
+    line-height: 1.5;
+    max-width: 26ch;
+}
+
+.movie-card:hover .movie-overlay { opacity: 1; }
+.movie-card:hover img { transform: scale(1.05); }

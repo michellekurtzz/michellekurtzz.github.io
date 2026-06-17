@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receitas Favoritas | Michelle Kurtz</title>
+    <link href="css/style.css" rel="stylesheet">
+    <script>if(localStorage.getItem("tema")==="escuro")document.documentElement.classList.add("dark");</script>
+</head>
+
+<body>
+    <!-- Hero -->
+    <header class="page-hero">
+        <div class="container">
+            <span class="label">Na cozinha</span>
+            <h1>Receitas <em>Favoritas</em></h1>
+            <p>
+                Algumas receitas que gosto de preparar e compartilhar.
+            </p>
+        </div>
+    </header>
+
+    <!-- Nav -->
+    <nav class="nav-second">
+        <ul class="container">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Sobre Mim</a></li>
+            <li><a href="curriculum.html">Currículo</a></li>
+            <li><a href="contact.html">Contato</a></li>
+            <li><a href="#" aria-current="page">Receitas</a></li>
+        </ul>
+    </nav>
+
+    <main class="section">
+        <div class="container">
+            <div class="recipe-grid">
+
+                <!-- Linguini com Iscas de Mignon -->
+                <article class="recipe-card">
+                    <img src="./assets/linguini-iscas.jpeg" alt="Linguini com iscas de filé mignon">
+                    <div class="recipe-content">
+                        <h2>Linguini com Iscas de Mignon</h2>
+                        <p>
+                            Massa cremosa com filé mignon, alho-poró e vinho branco, perfeita 
+                            para ocasiões especiais.
+                        </p>
+                        <a href="linguini-iscas.html" class="recipe-button">
+                            Ver receita completa →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Pãezinhos Doces -->
+                <article class="recipe-card">
+                    <img src="./assets/paezinhos-doces.jpeg" alt="Pãezinhos doces caseiros">
+                    <div class="recipe-content">
+                        <h2>Pãezinhos Doces</h2>
+                        <p>
+                            Pãezinhos macios e fofinhos, finalizados com calda e coco ralado.
+                            Uma receita perfeita para acompanhar um café.
+                        </p>
+                        <a href="paezinhos-doces.html" class="recipe-button">
+                            Ver receita completa →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Mousse de Maracujá -->
+                <article class="recipe-card">
+                    <img src="./assets/mousse.jpeg" alt="Mousse de maracujá em taça">
+                    <div class="recipe-content">
+                        <h2>Mousse de Maracujá</h2>
+                        <p>
+                            Uma sobremesa refrescante e muito fácil de fazer.
+                        </p>
+                        <a href="mousse-maracuja.html" class="recipe-button">
+                            Ver receita completa →
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Michelle Kurtz • Blog Pessoal</p>
+    </footer>
+
+    <div id="accessibility-controls">
+        <button id="darkModeButton" aria-label="Ativar modo escuro">🌙</button>
+        <button id="increaseFont" aria-label="Aumentar fonte">A+</button>
+        <button id="decreaseFont" aria-label="Diminuir fonte">A−</button>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

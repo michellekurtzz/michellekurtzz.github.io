@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Michelle Kurtz</title>
+    <link href="css/style.css" rel="stylesheet">
+    <script>if (localStorage.getItem("tema") === "escuro") document.documentElement.classList.add("dark");</script>
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="container header-content">
+            <h1 class="logo">Michelle Kurtz</h1>
+
+            <nav class="menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="about.html">Sobre Mim</a></li>
+                    <li><a href="curriculum.html">Currículo</a></li>
+                    <li><a href="contact.html">Contato</a></li>
+                    <li><a href="receitas.html">Receitas</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Apresentação -->
+        <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="hero-eyebrow">Blog Pessoal</p>
+                    <h2>Bem-vindo ao<br>meu <em>blog</em></h2>
+                    <p class="hero-quote">
+                        Aprendendo, criando e explorando novas possibilidades no universo da tecnologia.
+                    </p>
+                    <p class="hero-body">
+                        Entre códigos e novas descobertas, este blog compartilha minha jornada, projetos e
+                        interesses na área da tecnologia.
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <img class="img-light" src="assets/hero-light.png"
+                        alt="Mesa de trabalho com computador e código, tons claros">
+                    <img class="img-dark" src="assets/hero-dark.png"
+                        alt="Mesa de trabalho com computador e código, tons escuros">
+                </div>
+            </div>
+        </section>
+
+        <!-- Explore -->
+        <section class="explore">
+            <div class="container">
+                <div class="explore-header">
+                    <span class="label">Navegue</span>
+                    <h2>Explore Meu Blog</h2>
+                </div>
+                <div class="cards-grid">
+
+                    <article class="card">
+                        <h3>Interesses em Tecnologia</h3>
+                        <a href="about.html#tech">Explorar →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Formação & Conhecimentos</h3>
+                        <a href="curriculum.html#academic">Explorar →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Projetos Recentes</h3>
+                        <a href="curriculum.html#github">Explorar →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Hobbies</h3>
+                        <a href="about.html#hobbies">Explorar →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Filmes & Séries</h3>
+                        <a href="about.html#movies">Explorar →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Músicas Favoritas</h3>
+                        <a href="about.html#musics">Explorar →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Receitas Favoritas</h3>
+                        <a href="receitas.html">Explorar →</a>
+                    </article>
+
+                    <article class="card">
+                        <h3>Mousse de Maracujá</h3>
+                        <a href="mousse-maracuja.html">Explorar →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Michelle Kurtz • Blog Pessoal</p>
+    </footer>
+
+    <div id="accessibility-controls">
+        <button id="darkModeButton" aria-label="Ativar modo escuro">🌙</button>
+        <button id="increaseFont" aria-label="Aumentar fonte">A+</button>
+        <button id="decreaseFont" aria-label="Diminuir fonte">A−</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
