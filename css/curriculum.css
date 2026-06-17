@@ -7,8 +7,6 @@
 .curriculum-section:nth-child(even) { background: var(--bg-alt); }
 .curriculum-section:nth-child(odd)  { background: var(--bg); }
 
-
-/* Tabela */
 .table-wrapper {
     overflow-x: auto;
     margin-top: 2rem;
@@ -43,7 +41,6 @@ td {
 
 tr:last-child td { border-bottom: none; }
 
-/* Skills */
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -72,14 +69,12 @@ tr:last-child td { border-bottom: none; }
 }
 
 
-/* Listas */
 .curriculum-section ul { margin-top: 1rem; }
 .curriculum-section li {
     margin-bottom: 0.9rem;
     color: var(--text-muted);
 }
 
-/* Mini card projeto */
 .mini-card {
     background: var(--surface);
     border: 1px solid var(--border);

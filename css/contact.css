@@ -10,7 +10,6 @@
 .contact-info h2   { margin: 0.75rem 0 1.25rem; }
 .contact-info p    { color: var(--text-muted); margin-bottom: 1rem; }
 
-/* formulário */
 .contact-form-section {
     background: var(--surface);
     padding: 2.5rem;

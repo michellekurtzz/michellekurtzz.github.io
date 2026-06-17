@@ -1,4 +1,4 @@
-// DARK MODE — aplicado no <html> para evitar flash ao navegar
+// DARK MODE
 const darkModeButton = document.getElementById("darkModeButton");
 
 if (darkModeButton) {
@@ -16,7 +16,6 @@ if (darkModeButton) {
         }
     });
 
-    // Sincroniza ícone com o estado já aplicado pelo script inline do <head>
     if (document.documentElement.classList.contains("dark")) {
         darkModeButton.textContent = "☀️";
         darkModeButton.setAttribute("aria-label", "Ativar modo claro");

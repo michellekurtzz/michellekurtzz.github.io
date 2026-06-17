@@ -8,7 +8,6 @@
     overflow: hidden;
 }
 
-/* Detalhe decorativo de fundo */
 .hero::before {
     content: '';
     position: absolute;
@@ -19,7 +18,6 @@
     background: radial-gradient(ellipse at center, var(--accent-light) 0%, transparent 65%);
     pointer-events: none;
 }
-
 
 .hero-content {
     display: grid;

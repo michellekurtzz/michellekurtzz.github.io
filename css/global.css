@@ -3,7 +3,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap');
 
 :root {
-    /* Paleta */
     --bg:           #F9F7F4;
     --bg-alt:       #F2EFE9;
     --surface:      #FFFFFF;
@@ -16,11 +15,9 @@
     --accent-light: #F0E8D8;
     --nav-bg:       rgba(249,247,244,0.94);
 
-    /* Tipografia */
     --font-display: 'Cormorant Garamond', Georgia, serif;
     --font-body:    'Inter', system-ui, sans-serif;
 
-    /* Escala */
     --fs-xs:   0.75rem;
     --fs-sm:   0.8125rem;
     --fs-base: 1rem;
@@ -30,20 +27,17 @@
     --fs-2xl:  3rem;
     --fs-3xl:  4.5rem;
 
-    /* Espaçamento */
     --sp-xs:  0.5rem;
     --sp-sm:  1rem;
     --sp-md:  2rem;
     --sp-lg:  4rem;
     --sp-xl:  7rem;
 
-    /* Transição suave */
     --ease:   0.28s cubic-bezier(0.4, 0, 0.2, 1);
 
     --radius: 2px;
 }
 
-/* Remove margens e paddings padrão dos navegadores */
 *, *::before, *::after {
     box-sizing: border-box;
     margin: 0;
@@ -81,7 +75,6 @@ nav ul { list-style: none; }
 
 main ul, main ol { margin-left: 1.5rem; }
 
-/* Tipografia */
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-display);
     font-weight: 400;
@@ -89,7 +82,6 @@ h1, h2, h3, h4, h5, h6 {
     color: var(--heading);
 }
 
-/* clamp() faz o tamanho variar conforme a tela */
 h1 { font-size: clamp(2.5rem, 6vw, var(--fs-3xl)); }
 h2 { font-size: clamp(1.8rem, 4vw, var(--fs-2xl)); }
 h3 { font-size: clamp(1.3rem, 3vw, var(--fs-xl)); }
@@ -124,7 +116,6 @@ p {
     font-style: italic;
 }
 
-/* Footer */
 footer {
     text-align: center;
     padding: var(--sp-md);
@@ -140,7 +131,6 @@ footer p {
 }
 
 
-/* Botões de acessibilidade */
 #accessibility-controls {
     position: fixed;
     right: var(--sp-md);

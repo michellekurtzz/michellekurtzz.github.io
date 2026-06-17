@@ -156,8 +156,6 @@ html.dark form button:hover {
     background: var(--accent-hover);
 }
 
-/* Movie overlay já escuro, ok */
-
 /* Recipe info tags */
 html.dark .recipe-info span {
     background: var(--surface);
